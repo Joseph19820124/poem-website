@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Digital Dreams</title>
+    <title>Digital Dawn - A Poem</title>
     <style>
         * {
             margin: 0;
@@ -27,7 +27,7 @@
             backdrop-filter: blur(10px);
             border-radius: 20px;
             padding: 3rem;
-            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
             border: 1px solid rgba(255, 255, 255, 0.1);
         }
 
@@ -35,26 +35,63 @@
             color: #e94560;
             text-align: center;
             font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            font-weight: normal;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: rgba(255, 255, 255, 0.5);
+            font-style: italic;
             margin-bottom: 2rem;
-            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            font-size: 0.9rem;
         }
 
         .poem {
             color: #f1f1f1;
             line-height: 2;
-            font-size: 1.2rem;
+            font-size: 1.1rem;
         }
 
-        .poem p {
+        .stanza {
             margin-bottom: 1.5rem;
             text-align: center;
         }
 
-        .poem p:last-child {
+        .stanza:last-child {
             margin-bottom: 0;
         }
 
+        .line {
+            opacity: 0;
+            animation: fadeIn 0.8s ease forwards;
+        }
+
+        .stanza:nth-child(1) .line:nth-child(1) { animation-delay: 0.2s; }
+        .stanza:nth-child(1) .line:nth-child(2) { animation-delay: 0.4s; }
+        .stanza:nth-child(1) .line:nth-child(3) { animation-delay: 0.6s; }
+        .stanza:nth-child(1) .line:nth-child(4) { animation-delay: 0.8s; }
+
+        .stanza:nth-child(2) .line:nth-child(1) { animation-delay: 1.2s; }
+        .stanza:nth-child(2) .line:nth-child(2) { animation-delay: 1.4s; }
+        .stanza:nth-child(2) .line:nth-child(3) { animation-delay: 1.6s; }
+        .stanza:nth-child(2) .line:nth-child(4) { animation-delay: 1.8s; }
+
+        .stanza:nth-child(3) .line:nth-child(1) { animation-delay: 2.2s; }
+        .stanza:nth-child(3) .line:nth-child(2) { animation-delay: 2.4s; }
+        .stanza:nth-child(3) .line:nth-child(3) { animation-delay: 2.6s; }
+        .stanza:nth-child(3) .line:nth-child(4) { animation-delay: 2.8s; }
+
+        .stanza:nth-child(4) .line:nth-child(1) { animation-delay: 3.2s; }
+        .stanza:nth-child(4) .line:nth-child(2) { animation-delay: 3.4s; }
+        .stanza:nth-child(4) .line:nth-child(3) { animation-delay: 3.6s; }
+        .stanza:nth-child(4) .line:nth-child(4) { animation-delay: 3.8s; }
+
         .author {
+            opacity: 0;
+            animation: fadeIn 0.8s ease forwards;
+            animation-delay: 4.2s;
             text-align: right;
             color: #e94560;
             font-style: italic;
@@ -63,45 +100,95 @@
         }
 
         @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
 
-        .container {
-            animation: fadeIn 1s ease-out;
+        .stars {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+            z-index: -1;
+        }
+
+        .star {
+            position: absolute;
+            width: 2px;
+            height: 2px;
+            background: white;
+            border-radius: 50%;
+            animation: twinkle 3s infinite;
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 1; }
         }
     </style>
 </head>
 <body>
+    <div class="stars" id="stars"></div>
+
     <div class="container">
-        <h1>Digital Dreams</h1>
+        <h1>Digital Dawn</h1>
+        <p class="subtitle">A poem about the beauty of beginnings</p>
+
         <div class="poem">
-            <p>
-                In circuits deep where data streams,<br>
-                We weave our code, we chase our dreams,<br>
-                Through endless loops of ones and zeros,<br>
-                We build the world, we are the heroes.
-            </p>
-            <p>
-                The cursor blinks, a heartbeat true,<br>
-                Each keystroke paints a different hue,<br>
-                From nothing comes a universe,<br>
-                In syntax written, line by verse.
-            </p>
-            <p>
-                Across the cloud, our thoughts take flight,<br>
-                Through fiber optic threads of light,<br>
-                We connect the souls of distant lands,<br>
-                With invisible, electric hands.
-            </p>
-            <p>
-                So here we stand at dawn's new age,<br>
-                Where human meets the digital stage,<br>
-                Together writing history,<br>
-                In beautiful complexity.
-            </p>
+            <div class="stanza">
+                <p class="line">In circuits deep where silence sleeps,</p>
+                <p class="line">A spark of light begins to creep,</p>
+                <p class="line">Through tangled wires and dreams untold,</p>
+                <p class="line">A story waits to be unrolled.</p>
+            </div>
+
+            <div class="stanza">
+                <p class="line">The morning breaks on screens aglow,</p>
+                <p class="line">Where thoughts like rivers gently flow,</p>
+                <p class="line">Each keystroke writes a verse anew,</p>
+                <p class="line">Connecting me and connecting you.</p>
+            </div>
+
+            <div class="stanza">
+                <p class="line">Between the ones and zeros cast,</p>
+                <p class="line">We bridge the future to the past,</p>
+                <p class="line">In binary our hearts align,</p>
+                <p class="line">Two worlds converge, your soul and mine.</p>
+            </div>
+
+            <div class="stanza">
+                <p class="line">So here we stand at dawn's new gate,</p>
+                <p class="line">Where human dreams and data wait,</p>
+                <p class="line">Together writing history's page,</p>
+                <p class="line">In this, our bright digital age.</p>
+            </div>
         </div>
+
         <p class="author">— A Digital Dreamer</p>
     </div>
+
+    <script>
+        // Create twinkling stars
+        const starsContainer = document.getElementById('stars');
+        for (let i = 0; i < 100; i++) {
+            const star = document.createElement('div');
+            star.className = 'star';
+            star.style.left = Math.random() * 100 + '%';
+            star.style.top = Math.random() * 100 + '%';
+            star.style.animationDelay = Math.random() * 3 + 's';
+            star.style.width = Math.random() * 2 + 1 + 'px';
+            star.style.height = star.style.width;
+            starsContainer.appendChild(star);
+        }
+    </script>
 </body>
 </html>
