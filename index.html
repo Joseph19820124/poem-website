@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Dreams</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            font-family: 'Georgia', serif;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 600px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 3rem;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        h1 {
+            color: #e94560;
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .poem {
+            color: #f1f1f1;
+            line-height: 2;
+            font-size: 1.2rem;
+        }
+
+        .poem p {
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        .poem p:last-child {
+            margin-bottom: 0;
+        }
+
+        .author {
+            text-align: right;
+            color: #e94560;
+            font-style: italic;
+            margin-top: 2rem;
+            font-size: 1rem;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .container {
+            animation: fadeIn 1s ease-out;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Digital Dreams</h1>
+        <div class="poem">
+            <p>
+                In circuits deep where data streams,<br>
+                We weave our code, we chase our dreams,<br>
+                Through endless loops of ones and zeros,<br>
+                We build the world, we are the heroes.
+            </p>
+            <p>
+                The cursor blinks, a heartbeat true,<br>
+                Each keystroke paints a different hue,<br>
+                From nothing comes a universe,<br>
+                In syntax written, line by verse.
+            </p>
+            <p>
+                Across the cloud, our thoughts take flight,<br>
+                Through fiber optic threads of light,<br>
+                We connect the souls of distant lands,<br>
+                With invisible, electric hands.
+            </p>
+            <p>
+                So here we stand at dawn's new age,<br>
+                Where human meets the digital stage,<br>
+                Together writing history,<br>
+                In beautiful complexity.
+            </p>
+        </div>
+        <p class="author">— A Digital Dreamer</p>
+    </div>
+</body>
+</html>
